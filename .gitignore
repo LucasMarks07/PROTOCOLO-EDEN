@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Progresso de finais de cada jogador (gerado pelo jogo)
+progresso_salvo.txt
