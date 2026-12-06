@@ -10,6 +10,8 @@ Higor só queria sobreviver a mais uma prova de Arquitetura de Computadores. Mas
 - Estatísticas ao terminar cada final (chance, raridade, caminhos, tempo da partida) e créditos
 - Velocidade do jogo configurável: 1.0x, 1.5x, 2x e 3x (menu **[3] CONFIGURAÇÕES**)
 
+**Apresentação do projeto:** https://lucasmarks07.github.io/PROTOCOLO-EDEN/
+
 ## Como jogar
 
 **Jeito mais fácil:** baixe o instalador `Instalar Protocolo Eden.exe` na aba **Releases** deste repositório e siga os passos. Ele cria o ícone na Área de Trabalho.
